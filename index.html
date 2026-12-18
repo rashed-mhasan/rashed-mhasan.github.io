@@ -77,82 +77,55 @@
       <h2>Projects</h2>
       <div class="card-grid">
 
-        <div class="card">
+        <div class="card mace-project-card">
         
-          <h3>First-Principles Machine-Learned Potentials for Solid-Melt Organic Molecules</h3>
+          <h3>
+            First-Principles Machine-Learned Potentials for
+            Solid-Melt Organic Molecules
+          </h3>
         
-          <div class="project-feature-images">
-            <img src="images/DFT_configurations_dataset.jpg"
-                 alt="Generation of diverse 3-chloromandelic acid configurations for first-principles calculations"
-                 class="project-image">
-        
-            <img src="images/DFT_MACE_LAMMPS_workflow.jpg"
-                 alt="VASP to MACE to LAMMPS machine-learning potential workflow"
-                 class="project-image">
-          </div>
+          <!-- Main representative figure -->
+          <img
+            src="images/DFT_MACE_LAMMPS_workflow.jpg"
+            alt="First-principles to MACE to molecular dynamics workflow"
+            class="project-image"
+          >
         
           <p>
-            Developed a first-principles machine-learning workflow for organic molecular
-            systems using 3-chloromandelic acid (3-ClMA) as a representative solid-melt
-            molecular system.
+            Developed a first-principles machine-learning workflow for organic
+            molecular systems using 3-chloromandelic acid (3-ClMA) as a
+            representative solid-melt molecular system.
           </p>
         
           <p>
-            Generated a diverse dataset of nearly <strong>10,000 molecular configurations</strong>
-            spanning temperatures from <strong>300 to 440 K</strong>. The dataset included
-            relaxed structures and systematically perturbed configurations created through
-            molecular translation, rotation, volume scaling, and random atomic displacements.
+            Generated a diverse first-principles dataset spanning solid and melt
+            configurations and used it to train and validate a
+            <strong>MACE machine-learned interatomic potential</strong>.
           </p>
         
-          <p>
-            This sampling strategy was designed to expose the model to a broad range of
-            molecular environments relevant to both solid and melt states. Carefully
-            converged VASP single-point calculations were then performed to obtain
-            reference energies, atomic forces, and stresses.
-          </p>
-        
-          <p>
-            The resulting first-principles dataset was used to train and validate a
-            <strong>MACE machine-learned interatomic potential</strong>. On the independent
-            test set, the model achieved an energy RMSE of approximately
-            <strong>1.77 meV/atom</strong> and a force RMSE of approximately
-            <strong>0.018 eV/Å</strong>, showing close agreement with the underlying
-            VASP calculations.
-          </p>
-        
-          <p>
-            The trained model provides a pathway toward larger-scale molecular dynamics
-            simulations while retaining near first-principles accuracy. The broader goal
-            is to investigate molecular structure, melting, crystallization pathways,
-            polymorph stability, and phase evolution at time and length scales that are
-            difficult to access directly with first-principles molecular dynamics.
-          </p>
-        
+          <!-- Key statistics -->
           <div class="project-stats">
-            <span><strong>~10,000</strong> configurations</span>
-            <span><strong>300–440 K</strong> temperature range</span>
-            <span><strong>1.77 meV/atom</strong> energy RMSE</span>
-            <span><strong>0.018 eV/Å</strong> force RMSE</span>
-          </div>
         
-          <div class="project-gallery">
-            <img src="images/DFT_Energy_data.jpg"
-                 alt="First-principles energy distribution across molecular configurations">
+            <div class="stat-box">
+              <strong>~10,000</strong>
+              <span>Configurations</span>
+            </div>
         
-            <img src="images/DFT_Force_data.jpg"
-                 alt="First-principles atomic force distribution across molecular configurations">
+            <div class="stat-box">
+              <strong>300–440 K</strong>
+              <span>Temperature Range</span>
+            </div>
         
-            <img src="images/DFT_Stress_data.jpg"
-                 alt="First-principles stress distribution across molecular configurations">
+            <div class="stat-box">
+              <strong>1.77 meV/atom</strong>
+              <span>Energy RMSE</span>
+            </div>
         
-            <img src="images/Train_data.jpg"
-                 alt="MACE training energy and force comparison against VASP">
+            <div class="stat-box">
+              <strong>0.018 eV/Å</strong>
+              <span>Force RMSE</span>
+            </div>
         
-            <img src="images/Valid_data.jpg"
-                 alt="MACE validation energy and force comparison against VASP">
-        
-            <img src="images/Test_data.jpg"
-                 alt="MACE test energy and force comparison against VASP">
           </div>
         
           <div class="tag-list">
@@ -162,14 +135,168 @@
             <span class="tag">MACE</span>
             <span class="tag">Machine-Learned Potentials</span>
             <span class="tag">Molecular Dynamics</span>
-            <span class="tag">Solid-Melt Systems</span>
             <span class="tag">HPC</span>
           </div>
         
-          <p class="project-contact">
-            For more information about this project, please feel free to
-            <a href="#contact">contact me</a>.
-          </p>
+          <!-- Expandable detailed section -->
+          <details class="project-details">
+        
+            <summary>View Project Details</summary>
+        
+            <div class="project-details-content">
+        
+              <!-- Configuration Generation -->
+        
+              <h4>Configuration Generation</h4>
+        
+              <p>
+                Generated a diverse dataset of nearly
+                <strong>10,000 molecular configurations</strong> spanning
+                temperatures from <strong>300 to 440 K</strong>.
+                The dataset included relaxed structures together with systematically
+                perturbed configurations generated through molecular translation,
+                rotation, volume scaling, and random atomic displacements.
+              </p>
+        
+              <p>
+                This sampling strategy was designed to expose the model to a broad
+                range of molecular environments relevant to both solid and melt states.
+              </p>
+        
+              <img
+                src="images/DFT_configurations_dataset.jpg"
+                alt="Generation of diverse 3-chloromandelic acid configurations"
+                class="detail-image"
+              >
+        
+        
+              <!-- First-Principles Dataset -->
+        
+              <h4>First-Principles Dataset</h4>
+        
+              <p>
+                Carefully converged VASP single-point calculations were performed
+                to obtain reference energies, atomic forces, and stresses.
+                These calculations provided the first-principles reference dataset
+                used for machine-learning potential development.
+              </p>
+        
+              <div class="detail-gallery">
+        
+                <figure>
+                  <img
+                    src="images/DFT_Energy_data.jpg"
+                    alt="Energy distribution of first-principles configurations"
+                  >
+                  <figcaption>
+                    Energy distribution across the first-principles dataset
+                  </figcaption>
+                </figure>
+        
+                <figure>
+                  <img
+                    src="images/DFT_Force_data.jpg"
+                    alt="Atomic force distribution of first-principles configurations"
+                  >
+                  <figcaption>
+                    Atomic-force distribution across the first-principles dataset
+                  </figcaption>
+                </figure>
+        
+                <figure>
+                  <img
+                    src="images/DFT_Stress_data.jpg"
+                    alt="Stress distribution of first-principles configurations"
+                  >
+                  <figcaption>
+                    Stress distribution across the first-principles dataset
+                  </figcaption>
+                </figure>
+        
+              </div>
+        
+        
+              <!-- MACE Workflow -->
+        
+              <h4>MACE Training and Molecular Dynamics Workflow</h4>
+        
+              <p>
+                The curated first-principles dataset was used to train and validate
+                a MACE machine-learned interatomic potential.
+                The workflow connects VASP reference calculations, dataset preparation,
+                model training and validation, and subsequent large-scale molecular
+                dynamics simulations with LAMMPS.
+              </p>
+        
+              <img
+                src="images/DFT_MACE_LAMMPS_workflow.jpg"
+                alt="VASP to MACE to LAMMPS workflow"
+                class="detail-image"
+              >
+        
+        
+              <!-- Model Performance -->
+        
+              <h4>Model Performance</h4>
+        
+              <p>
+                The trained model showed close agreement with the underlying
+                first-principles calculations.
+                On the independent test dataset, the model achieved an energy RMSE
+                of approximately <strong>1.77 meV/atom</strong> and a force RMSE
+                of approximately <strong>0.018 eV/Å</strong>.
+              </p>
+        
+              <div class="detail-gallery">
+        
+                <figure>
+                  <img
+                    src="images/Train_data.jpg"
+                    alt="MACE training dataset energy and force performance"
+                  >
+                  <figcaption>Training set</figcaption>
+                </figure>
+        
+                <figure>
+                  <img
+                    src="images/Valid_data.jpg"
+                    alt="MACE validation dataset energy and force performance"
+                  >
+                  <figcaption>Validation set</figcaption>
+                </figure>
+        
+                <figure>
+                  <img
+                    src="images/Test_data.jpg"
+                    alt="MACE test dataset energy and force performance"
+                  >
+                  <figcaption>Independent test set</figcaption>
+                </figure>
+        
+              </div>
+        
+        
+              <!-- Broader Goal -->
+        
+              <h4>Research Goal</h4>
+        
+              <p>
+                The trained model provides a pathway toward larger-scale molecular
+                dynamics simulations while retaining near first-principles accuracy.
+                The broader goal is to investigate molecular structure, melting,
+                crystallization pathways, polymorph stability, and phase evolution
+                at time and length scales that are difficult to access directly with
+                first-principles molecular dynamics.
+              </p>
+        
+              <p class="project-contact">
+                For more information about this project, please feel free to
+                <a href="#contact">contact me</a>.
+              </p>
+        
+            </div>
+        
+          </details>
         
         </div>
         
