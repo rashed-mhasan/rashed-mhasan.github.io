@@ -22,3 +22,80 @@
 .profile-email{font-size:12px;color:var(--muted);margin-top:14px;overflow-wrap:anywhere}.profile-email a{color:var(--blue)}@media(max-width:650px){.profile-email{grid-column:1/-1;grid-row:4;margin-top:12px}}
 /* Reference-inspired clean academic introduction */
 .integrated-opening .hero{grid-template-columns:280px minmax(0,1fr);gap:64px;padding-top:56px;padding-bottom:62px;max-width:1080px}.opening-profile{text-align:center;padding-top:8px}.opening-profile .portrait img{width:230px;height:230px;border-radius:50%;margin:0 auto;object-position:center 35%;border:1px solid #e3e3e7}.opening-profile h1{font-size:25px;letter-spacing:-.6px;margin:22px 0 0;font-weight:600}.opening-role{font-size:12px;margin:8px 0 0;line-height:1.6}.profile-socials{justify-content:center;gap:14px;margin-top:22px}.profile-socials a{background:transparent;border-radius:8px;color:#50545c;width:40px;height:40px}.profile-socials svg{width:23px;height:23px}.profile-socials a:hover{background:#f1f3f6;transform:translateY(-1px)}.opening-about h2.opening-about-title{font-size:28px;letter-spacing:-.8px;margin-bottom:18px;font-weight:550}.opening-about .biography-text p{font-size:15px;line-height:1.8}.opening-about .biography-text p+p{margin-top:20px}.opening-about .buttons{margin-top:24px}.profile-cv{display:inline-flex;align-items:center;gap:9px;padding:9px 18px;border:1px solid #bfc6d0;border-radius:8px;color:#445368;font-size:13px;min-height:44px;transition:background .2s}.profile-cv svg{width:18px;height:18px}.profile-cv:hover{background:#f3f5f8;text-decoration:none}@media(max-width:900px){.integrated-opening .hero{grid-template-columns:230px minmax(0,1fr);gap:36px}.opening-profile .portrait img{width:200px;height:200px}.opening-profile h1{font-size:24px}}@media(max-width:650px){.integrated-opening .hero{grid-template-columns:1fr;gap:32px;padding-top:32px;padding-bottom:45px}.opening-profile{display:flex;flex-direction:column;align-items:center;padding:0}.opening-profile .portrait img{width:180px;height:180px}.opening-profile h1{align-self:auto;margin-top:18px}.opening-role{align-self:auto;margin-top:6px}.profile-socials{margin-top:14px;gap:14px}.opening-about h2.opening-about-title{font-size:25px}.opening-about .biography-text p{font-size:15px}}
+
+
+/* =========================================================
+   DFT / MACE TWO-PART PROJECT
+   ========================================================= */
+
+.project-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.stat-box {
+  background: #f5f5f7;
+  border: 1px solid #dcdce0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.stat-box strong {
+  display: block;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 3px;
+}
+
+.stat-box span {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.project-gallery figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.project-gallery img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #e1e1e5;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.project-gallery figcaption {
+  margin-top: 6px;
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--muted);
+  text-align: center;
+}
+
+.project-contact {
+  margin-top: 20px !important;
+}
+
+@media (max-width: 650px) {
+  .project-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+}
