@@ -546,3 +546,85 @@ p {
   padding: 15px 18px;
   margin-bottom: 10px;
 }
+
+
+/* =========================================================
+   First-Principles / MACE Project
+   Feature images, project statistics, and image gallery
+   ========================================================= */
+
+.project-feature-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 18px;
+}
+
+.project-feature-images .project-image {
+  width: 100%;
+  height: auto;
+  margin-bottom: 0;
+  border-radius: 10px;
+  border: 1px solid #e2d8cb;
+  box-shadow: 0 4px 12px rgba(80, 65, 50, 0.06);
+}
+
+/* Key quantitative results */
+.project-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.project-stats span {
+  display: block;
+  background: #f4efe8;
+  color: #4b4037;
+  border: 1px solid #ddd1c3;
+  border-radius: 8px;
+  padding: 11px 13px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.project-stats strong {
+  color: #2a241f;
+  font-weight: 600;
+}
+
+/* DFT / MACE results gallery */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 18px;
+}
+
+.project-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e2d8cb;
+  box-shadow: 0 3px 10px rgba(80, 65, 50, 0.05);
+}
+
+/* Contact line at the bottom of the project */
+.project-contact {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.project-contact a {
+  font-weight: 600;
+}
+
+/* Stack project images and statistics on smaller screens */
+@media (max-width: 700px) {
+  .project-feature-images,
+  .project-stats,
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+}
