@@ -99,3 +99,67 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* =========================================================
+   PROJECT EXPANSION FIX
+   Only the clicked project grows.
+   ========================================================= */
+
+/* Do not force cards in the same row to equal height */
+#projects .card-grid {
+  grid-auto-rows: auto;
+  align-items: start;
+}
+
+/* Each project keeps its own natural height */
+#projects .project,
+#projects .project:first-child {
+  align-self: start;
+  height: auto;
+  min-height: 0;
+}
+
+/* Project body should not stretch to fill another card */
+#projects .project-body {
+  flex: 0 1 auto;
+}
+
+/* Keep the details control in normal document flow */
+#projects .project-body > details {
+  margin-top: 24px;
+  padding-top: 8px;
+}
+
+/* Do not float "Explore project" over expanded content */
+#projects .project-body summary {
+  position: static;
+  top: auto;
+  z-index: auto;
+  background: transparent;
+}
+
+/* Let the selected project expand naturally */
+#projects .project-body details[open] {
+  max-height: none;
+  overflow: visible;
+  overscroll-behavior: auto;
+}
+
+/* Keep the open summary spacing clean */
+#projects .project-body details[open] summary {
+  padding-bottom: 12px;
+}
+
+/* Mobile: same independent-card behavior */
+@media (max-width: 650px) {
+  #projects .card-grid {
+    grid-auto-rows: auto;
+    align-items: start;
+  }
+
+  #projects .project {
+    align-self: start;
+    height: auto;
+  }
+}
