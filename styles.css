@@ -163,3 +163,46 @@
     height: auto;
   }
 }
+/* =========================================================
+   SCIENCE QUOTE
+   ========================================================= */
+
+.quote-section {
+  padding: 55px 0;
+  background: #ffffff;
+}
+
+.science-quote {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  border: 0;
+}
+
+.science-quote p {
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.35;
+  letter-spacing: -0.8px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.science-quote cite {
+  display: block;
+  margin-top: 18px;
+  font-size: 12px;
+  color: var(--muted);
+  font-style: normal;
+  letter-spacing: 0.4px;
+}
+
+@media (max-width: 650px) {
+  .quote-section {
+    padding: 40px 0;
+  }
+
+  .science-quote p {
+    font-size: 24px;
+  }
+}
